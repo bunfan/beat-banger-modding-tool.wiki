@@ -10,7 +10,7 @@
 
 ***
          
-      Note : Static background support is planned for a later version of the modding tool.
+> **Note : Static background support is planned for a later version of the modding tool.**
 
 # Tool Overview
 ![tool_main](https://user-images.githubusercontent.com/42328288/120863722-01ecf600-c559-11eb-8813-22b65f35ebbd.png)
@@ -40,14 +40,14 @@
 * `Stop / Reset` : Stops the animation and music; Will set `current beat` back to `0`
 * `Go To Beat` : Will seek the song to the specified beat; Will also set the `current beat` to that number.
      
-      Warning: Functions may be added or removed in later versions of this tool
+> **Warning: Functions may be added or removed in later versions of this tool**
 
 Now that you know what all the buttons do. Let's get started >:3
 
 # Process
 Here are the steps for using the modding tool
 
-### Step 1 : Name your mod
+## Step 1 : Name your mod.
 
 When you open the tool, you'll be prompted to give it a name. 
 Once you type in the name of the tool and hit `Create`, It will
@@ -60,29 +60,34 @@ that will contain all of the folders necessary to place you loaded files.
 **Will create:**<br />
 ![folder_created](https://user-images.githubusercontent.com/42328288/120863054-f1884b80-c557-11eb-82fb-2350c9f2fb16.png)
 
-**Conatining:**<br />
+**Containing:**<br />
 ![interior](https://user-images.githubusercontent.com/42328288/120863189-23011700-c558-11eb-8838-fa773ea8a8d0.png)
 
-### Step 2 : Load 
+## Step 2 : Load chart files.
 
-The file should be of type `OGG`; Click on `Load Song` and select you file from the popup
+* Click on `Load Song` and select your file from the popup
+* Click on `Load JSON` and select your file from the popup
 
-### Step 3 : Load your JSON data
+> If you have a MIDI file already, you can convert it to JSON by dropping it into [Visipiano's MIDI to JSON converter](https://www.visipiano.com/midi-to-json-converter/)
 
-     Warning : The tool currently only charts data stored on MIDI track [2]. This will be changed in later updates
+It should look something like this...<br />
+![loaded_files](https://user-images.githubusercontent.com/42328288/120866606-50e95a00-c55e-11eb-98e8-0d228c5733d5.png)
 
-If you have a MIDI file already, you can convert it to JSON by dropping it into [Visipiano's MIDI to JSON converter](https://www.visipiano.com/midi-to-json-converter/)
+> Warning : The tool currently only charts data stored on MIDI track [2]. This will be changed in later updates
 
-The file should be of type `JSON`; Click on `Load JSON` and select you file from the popup
+## Step 3 : Setup your initial animation object.
 
-### Step 4 : Load your sprite sheets
+After you've loaded the song and chart files, You can get your sprite sheet into the transition section; 
+This will allow you to preview your animation along with the music you've loaded.
+
+* Click on the `Sprite Sheet` and select your starting animation from the popup
+
+You should now be able to preview the animation, by hitting `Play / Pause` in the preview section.
+
+![preview](https://user-images.githubusercontent.com/42328288/120867422-e6391e00-c55f-11eb-8484-0a61233d0154.png)
 
 
 
-
-During official development I used [Clip Studio Paint](https://www.clipstudio.net/en/?gclid=Cj0KCQjwnueFBhChARIsAPu3YkR62TFsLJamLcFkSoKHFmrQTqqy-i6ihtr4Xyi8iWi5Ym7cjXVRNroaAg--EALw_wcB), but any program that can export `PNG` images or export a `PNG` image sequence will work.
-
-More info on how to make sprite sheets [Here](#ss).
 
 
 
