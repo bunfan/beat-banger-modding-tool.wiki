@@ -33,7 +33,7 @@
 * `SFX Volume` : Sound FX volume  for the level.
 * `Animation Speed` : This is the value that determines how fast a singe animation loop will be. Use this is to fine tune you animation when you `preview` it.
 * `Flash Screen` : A toggle that will determine if the screen flashes during a transition
-* Add Transition` : Will create a `Transition Object` with all of your transition data; Will also copy all files loaded in the transition section to the mod files.
+* `Add Transition` : Will create a `Transition Object` with all of your transition data; Will also copy all files loaded in the transition section to the mod files.
 
 ### Preview
 * `Play / Pause` : Plays / Pauses the loaded sprite sheet with music (Requires Song `OGG` and Chart `JSON` to be loaded)
@@ -82,9 +82,53 @@ This will allow you to preview your animation along with the music you've loaded
 
 * Click on the `Sprite Sheet` and select your starting animation from the popup
 
-You should now be able to preview the animation, by hitting `Play / Pause` in the preview section.
-
+You should now be able to preview the animation, by hitting `Play / Pause` in the preview section.<br />
 ![preview](https://user-images.githubusercontent.com/42328288/120867422-e6391e00-c55f-11eb-8484-0a61233d0154.png)
+
+**Adding the initial Transition Object**
+* Make sure you set the set the current beat to `0` by clicking `Stop / Reset`
+* Click the `Add Transition` button
+* The transition should now appear Transition Log under the `Charting` section.
+
+It should look like this :<br />
+![transition_object](https://user-images.githubusercontent.com/42328288/120868381-f225df80-c561-11eb-9f2a-3083c0897547.png)
+
+## Step 4 : Add additional transitions
+
+* Play through the song until you reach the part you want to add the transition at, then pause.
+* Load the desired `Animation` / `Fx Sheet` / `Hit Sound` / `Transition Sound` into the transition generator
+* Select whether or not the animation can `Loop without input` (`Don't loop without input` is recommended if the transition isn't the first or last animation)
+* Click `Add Transition`
+
+The transition should be logged like so:<br />
+![transition_object_2](https://user-images.githubusercontent.com/42328288/120872362-8ac15d00-c56c-11eb-9891-1fef230eb806.png)
+
+> Tip : If you add a transition on a beat that already has one, It will be overwritten.
+
+> Warning : Make sure you add a "Final" or "Finishing" transition on the last beat of the song to let the game know when to end the level.
+
+## Step 5 : Generate Chart
+
+* Click the generate chart button; All of your files should be in the correct place.
+
+![generated](https://user-images.githubusercontent.com/42328288/120872537-0f13e000-c56d-11eb-92fc-1264d9f9a1ce.png)
+
+* The chart file should look something like this
+
+![image](https://user-images.githubusercontent.com/42328288/120872764-9b260780-c56d-11eb-8b78-7d723089bd65.png)
+
+## Step 6 : Add mod to game
+
+The last step is simple. Just mode the folder containing all of the files and the `Chart.cfg` in the the `Mods` folder where you installed Beat Banger.
+
+![move_to_mods](https://user-images.githubusercontent.com/42328288/120873082-aa598500-c56e-11eb-8302-47881b1fe7fe.png)
+
+### AND YOU'RE DONE!!!
+
+![image](https://user-images.githubusercontent.com/42328288/120873111-c65d2680-c56e-11eb-99a7-e725970bb0ea.png)
+
+
+
 
 
 
