@@ -7,6 +7,7 @@
 **Optional materials**
 * An OGG file with a sound for when you get a `Game Over` screen
 * A 256x256 image to act as the pattern for the background
+* Additional Sound FX
 
 ***
          
