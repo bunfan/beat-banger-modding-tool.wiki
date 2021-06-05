@@ -20,7 +20,7 @@
 * `Load Song` : OGG file of the song you wish to use
 * `Load JSON` : MIDI data converted to JSON ( Not Required to generate chart )
 * `Load Pattern` : 256x256 image to act as the pattern for the background ( Optional )
-* `Load OGG` : OGG file of the Sound that plays when you get a `Game Over`
+* `Load OGG` : OGG file of the sound that plays when you get a `Game Over`
 * `Post Song Delay` : Amount of time to wait before ending the level after the chart ends.
 * `Generate Chart` : Will create a `Chart.cfg` with all of your `Transition Objects` and MIDI data; Will also copy all files loaded in the charter section to the mod files.
 
