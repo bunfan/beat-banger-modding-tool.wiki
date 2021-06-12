@@ -70,10 +70,10 @@ Midi to chart correspondence:
 
 | Midi Note   | Chart Note  |
 | ----------- | ----------- |
-| B           | No spawn    |
 | C           | 1/2 Note    |
-| C#          | 1/4 Note    |
-| D           | 1/8 Note    |
+| D           | 1/4 Note    |
+| E           | 1/8 Note    |
+| F           | No spawn    |
 
 * Click on `Load Song` and select your file from the popup
 * Click on `Load JSON` and select your file from the popup
