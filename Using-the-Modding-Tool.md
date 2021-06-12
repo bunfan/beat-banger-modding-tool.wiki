@@ -66,6 +66,15 @@ that will contain all of the folders necessary to place you loaded files.
 
 ## Step 2 : Load chart files.
 
+Midi to chart correspondence:
+
+| Midi Note   | Chart Note  |
+| ----------- | ----------- |
+| B           | No spawn    |
+| C           | 1/2 Note    |
+| C#          | 1/4 Note    |
+| D           | 1/8 Note    |
+
 * Click on `Load Song` and select your file from the popup
 * Click on `Load JSON` and select your file from the popup
 
