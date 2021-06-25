@@ -4,7 +4,7 @@
 * 3 X 2 sprite sheets of the animations you'll be using in your mod
 
 **Optional materials**
-* An OGG file with a sound for when you get a `Game Over` screen
+* An OGG file with a sound for when you get a **Game Over** screen
 * A 256x256 image to act as the pattern for the background
 * Additional Sound FX
 
@@ -18,15 +18,15 @@
 ### Charter
 * `Load Song` : OGG file of the song you wish to use.
 * `Load Pattern` : 256x256 image to act as the pattern for the background ( Optional )
-* `Load OGG` : OGG file of the sound that plays when you get a `Game Over`(Optional)
+* `Load OGG` : OGG file of the sound that plays when you get a **Game Over** ( Optional )
 * `Post Song Delay` : Amount of time to wait before ending the level after the chart ends.
 * `Beats Per Minute` : The BPM of your OGG file.
-* `Animation Speed` : This is the value that determines how fast a single animation loop will be. Use this to fine tune your animation when you `preview` it.
+* `Animation Speed` : This is the value that determines how fast a single animation loop will be. Use this to fine tune your animation when you preview it.
 * `Starting Note Type` : The type of note that your song starts on.
 * `Music Volume` : Music volume for the level.
 * `SFX Volume` : Sound FX volume  for the level.
 * `Flash Screen` : A toggle that will determine if the screen flashes during a transition.
-* `Generate Chart` : Will create a `Chart.cfg` with all of your `Transition Objects` and MIDI data; Will also copy all files loaded in the charter section to the mod files.
+* `Generate Chart` : Will create a `Chart.cfg` with all of your **Transition Objects** and MIDI data; Will also copy all files loaded in the charter section to the mod files.
 * `Build and Test` : Opens an in-game preview of your mod to test.
 
 ### Transition Generator
@@ -57,9 +57,11 @@ Here are the steps for using the modding tool
 
 When you open the tool, you'll be prompted to give it a name
 and choose a file directory. This is where all future mods will go. 
+**In order for the build and test feature to work, the chosen 
+destination should be the "Mods" folder in your Beat Banger directory.**
 Once you type in the name of the mod and hit `Create`, It will
 create a folder in the directory specified above the create button
-that will contain all of the folders necessary to place your loaded files.
+that will contain all of the folders necessary to place your loaded files.<br />
 
 **For Example:**<br />
 ![splash_screen](https://user-images.githubusercontent.com/84646111/123465648-616c7d80-d5bc-11eb-9b06-1402783812f9.png)
@@ -108,7 +110,7 @@ It should look like this :<br />
 * Hit `Play / Pause` under the `Preview` section and use your keyboard to chart directly on the timeline. The song must be playing to do this.
 * The `Z` key charts half notes, the `X` key charts quarter notes, and the `C` key charts eight notes.
 * You only need to hit a key when changing the note type on your timeline.
-* Make sure your `Beats Per Minute` is imputed correctly to ensure the Timeline is on beat.
+* Make sure your `Beats Per Minute` is input correctly to ensure the Timeline is on beat.
 
 A Timeline page should look like this :<br />
 ![timeline](https://user-images.githubusercontent.com/84646111/123468388-ae9e1e80-d5bf-11eb-820c-eca481b5df77.png)
@@ -140,7 +142,7 @@ The transition should be logged like so:<br />
 
 ## Step 6 : Build and Test
 
-The last step is simple. Hit `Build and Test` or open up your mod in game to make sure everything functions properly. Your mod should automatically be imputed into your mods folder as long as it was the directory you chose.
+The last step is simple. Hit `Build and Test` or open up your mod in game to make sure everything functions properly. Your mod will be automatically injected into your **Mods** folder as long as it was the directory you chose.
 
 ![test_run](https://user-images.githubusercontent.com/84646111/123470255-25d4b200-d5c2-11eb-9661-c34cafa78627.png)
 
