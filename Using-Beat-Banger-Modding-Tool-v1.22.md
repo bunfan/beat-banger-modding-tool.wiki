@@ -1,3 +1,6 @@
+**Download**
+https://github.com/bunfan/beat-banger-modding-tool/releases
+
 # Materials Needed
 **Before you use the modding tool you're going to need a few things**
 * An OGG file of the song you want to use
