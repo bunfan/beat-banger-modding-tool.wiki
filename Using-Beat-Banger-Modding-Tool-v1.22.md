@@ -1,4 +1,4 @@
-**Download**
+**Download:**
 https://github.com/bunfan/beat-banger-modding-tool/releases
 
 # Materials Needed
